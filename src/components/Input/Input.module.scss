@@ -1,0 +1,26 @@
+.input {
+  padding: 8px 36px 8px 12px;
+  font-size: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.inputContainer {
+  position: relative;
+  display: inline-block;
+}
+
+.eyeButton,
+.clearButton {
+  position: absolute;
+  top: 55%;
+  transform: translateY(-50%);
+  background: none;
+  cursor: pointer;
+  padding: 4px;
+  border: none;
+}
+
+.eyeButton {
+  right: 4px;
+}
